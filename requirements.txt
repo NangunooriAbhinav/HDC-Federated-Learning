@@ -1,0 +1,12 @@
+numpy
+torch
+torchvision
+scipy
+tqdm
+joblib
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+pandas
